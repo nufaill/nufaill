@@ -6,7 +6,7 @@
 
 <a href="https://www.nufail.xyz"><img src="./social-portfolio.svg" width="165" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com/in/nufailtb"><img src="./social-linkedin.svg" width="165" alt="LinkedIn" /></a>&nbsp;
-<a href="https://instagram.com/_nxfxl.__"><img src="./social-instagram.svg" width="165" alt="Instagram" /></a>&nbsp;
+<a href="https://instagram.com/_nxfxl._"><img src="./social-instagram.svg" width="165" alt="Instagram" /></a>&nbsp;
 <a href="mailto:nufailtb77@gmail.com"><img src="./social-email.svg" width="165" alt="Email" /></a>&nbsp;
 <a href="https://wa.me/917902536866"><img src="./social-whatsapp.svg" width="165" alt="WhatsApp" /></a>
 
@@ -37,26 +37,6 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="./snake-light.svg"><img src="./snake.svg" width="100%" alt="Snake eating my contributions" /></picture>
 
 </div>
-
-## Play with my profile
-
-You are ❌. Click a square, then press **Submit new issue**.
-
-<!--ttt-->
-
-| | | |
-|:-:|:-:|:-:|
-| [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C0&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C1&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C2&body=Just+press+Submit) |
-| [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C3&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C4&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C5&body=Just+press+Submit) |
-| [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C6&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C7&body=Just+press+Submit) | [▢](https://github.com/nufaill/nufaill/issues/new?title=ttt%7C8&body=Just+press+Submit) |
-
-<!--/ttt-->
-
-## Ask my AI
-
-[Ask a question about me](https://github.com/nufaill/nufaill/issues/new?title=ask%7CWhat+is+Nufail+learning%3F&body=Edit+the+title+after+ask%7C+then+submit.+Your+question+and+the+answer+are+public.)
-
-<div align="center"><img src="https://komarev.com/ghpvc/?username=nufaill&label=Profile+views&color=000000&style=for-the-badge" alt="Profile views" /></div>
 
 ---
 
