@@ -2,15 +2,14 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./header-light.svg"><img src="./header.svg" width="100%" alt="Nufail T B" /></picture>
 
-<br/><br/>
+
 
 <a href="https://www.nufail.xyz"><img src="./social-portfolio.svg" width="165" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com/in/nufailtb"><img src="./social-linkedin.svg" width="165" alt="LinkedIn" /></a>&nbsp;
 <a href="https://instagram.com/_nxfxl._"><img src="./social-instagram.svg" width="165" alt="Instagram" /></a>&nbsp;
-<a href="mailto:nufailtb77@gmail.com"><img src="./social-email.svg" width="165" alt="Email" /></a>&nbsp;
 <a href="https://wa.me/917902536866"><img src="./social-whatsapp.svg" width="165" alt="WhatsApp" /></a>
 
-<br/><br/>
+
 
 </div>
 
